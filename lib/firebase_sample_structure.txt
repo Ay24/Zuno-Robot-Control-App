@@ -1,0 +1,31 @@
+Sample Firebase Realtime Database Structure:
+
+/robots
+  /ZUNO-001
+    location:
+      lat: 12.9716
+      lng: 77.5946
+      x: 120
+      y: 340
+    status:
+      online: true
+      last_seen: 1681234567890
+      task_in_progress: "Delivering medicine to Ward 3"
+      battery: 87
+      network:
+        ip: "192.168.1.101"
+        signal: "-65dBm"
+    commands:
+      current:
+        x: 200
+        y: 400
+        timestamp: 1681234567890
+      history:
+        - x: 120
+          y: 340
+          timestamp: 1681234000000
+          command: "Dock"
+        - x: 100
+          y: 300
+          timestamp: 1681233900000
+          command: "Pause" 
