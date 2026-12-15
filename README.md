@@ -1,46 +1,28 @@
 # ZUNO Hospital Robot Control App
 
-## Firebase Setup Steps
+A cross-platform **Flutter** & **Firebase** mobile/web control application for managing and interacting with the **ZUNO** hospital assistant robot.
 
-1. **Create a Firebase Project**
-   - Go to [Firebase Console](https://console.firebase.google.com/)
-   - Create a new project (e.g., `zuno-hospital-robots`)
+## Features
 
-2. **Add an App to Firebase**
-   - Register your Android/iOS app in the Firebase console
-   - Download `google-services.json` (Android) or `GoogleService-Info.plist` (iOS) and add to your project
+- **Real-Time Robot Control & Telemetry**: Connects to Firebase Realtime Database to monitor status and dispatch commands to the ZUNO robot.
+- **Authentication**: Secure staff login powered by Firebase Authentication (Email/Password).
+- **Cross-Platform**: Targets Android, iOS, and Web from a single Flutter/Dart codebase.
 
-3. **Enable Authentication**
-   - In Firebase Console, go to Authentication > Sign-in method
-   - Enable Email/Password
+## Tech Stack
 
-4. **Enable Realtime Database**
-   - Go to Realtime Database > Create Database
-   - Start in test mode (for development)
-   - Set rules as needed for production
+- **Framework**: Flutter (Dart)
+- **Backend / Cloud**: Firebase Authentication, Firebase Realtime Database
 
-5. **Add firebase_options.dart**
-   - Run `flutterfire configure` in your project root to generate `firebase_options.dart`
-   - Replace the placeholder in `lib/firebase_options.dart` with the generated file
+## Firebase Setup
 
-6. **Add Dependencies**
-   - Add these to your `pubspec.yaml`:
-     ```yaml
-     dependencies:
-       flutter:
-         sdk: flutter
-       firebase_core: ^2.0.0
-       firebase_auth: ^4.0.0
-       firebase_database: ^10.0.0
-       provider: ^6.0.0
-       google_maps_flutter: ^2.0.0 # or flutter_map
-       material_design_icons_flutter: ^6.0.0
-     ```
-   - Run `flutter pub get`
+1. Create a Firebase project in the [Firebase Console](https://console.firebase.google.com/).
+2. Register your Android/iOS app and place `google-services.json` (Android) or `GoogleService-Info.plist` (iOS) in the respective platform directory (git-ignored).
+3. Enable **Email/Password** under Authentication > Sign-in method.
+4. Create a **Realtime Database** and configure production security rules.
 
-7. **Run the App**
-   - `flutter run`
+## Getting Started
 
----
-
-See `lib/firebase_sample_structure.txt` for a sample database structure.
+```bash
+flutter pub get
+flutter run
+```
